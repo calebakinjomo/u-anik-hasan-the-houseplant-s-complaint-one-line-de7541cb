@@ -5,7 +5,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const LINE =
-  "I've been drinking my own condensation. Tastes like abandonment, with notes of dust.";
+  "I've been drinking my own condensation. Tastes like abandonment, with notes of you.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", LINE, "utf8");

@@ -12,9 +12,9 @@ Write the single text message a thirsty houseplant sends its owner after a week 
 
 ## The entry
 
-> I've been drinking my own condensation. Tastes like abandonment, with notes of dust.
+> I've been drinking my own condensation. Tastes like abandonment, with notes of you.
 
-84 characters, 13 words. A wine-tasting parody, deadpan: the plant has been reduced to sipping its own condensation, and reviews it like a vintage — abandonment, with notes of dust.
+83 characters, 13 words. A wine-tasting parody, deadpan: the plant has been reduced to sipping its own condensation, and reviews it like a vintage — abandonment, with notes of you: the final word turns the tasting note into a direct accusation of the owner.
 
 ## Run
 
